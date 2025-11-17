@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo-box">
+            <img src="./img/adminqspiders.CaRbyeaD.svg" alt="Q spider Logo" width="80px">
+        </div>
+    </header>
+
+    <main>
+        <section class="section-enrollment-form">
+            <h1 style="text-align: center; color: rgb(255, 166, 0);">Institute Details</h1>
+        <form action="./form_response.html" method="get" target="_blank">
+    <fieldset>
+        <legend>Application Form</legend>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Enter your name" required minlength="3" maxlength="50"><br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" placeholder="10-digit number" pattern="[0-9]{10}" required><br><br>
+
+        <label>Email ID:</label>
+        <input type="email" name="email" placeholder="example@gmail.com" required><br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required><br><br>
+
+        <label>Year of Passing:</label>
+        <input type="number" name="yearOfPassing" min="2000" max="2025" required><br><br>
+
+        <label>Upload Image:</label>
+        <input type="file" name="imageUpload" required><br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male" required>
+        <label>Male</label>
+        <input type="radio" name="gender" value="female">
+        <label>Female</label>
+        <input type="radio" name="gender" value="other">
+        <label>Other</label><br><br>
+
+        <label>Address:</label><br>
+        <textarea name="address" placeholder="Enter your full address" required minlength="10" maxlength="200"></textarea><br><br>
+
+        <label>Select Course:</label>
+        <select name="course" required>
+            <option value="" hidden>-- Choose a Course --</option>
+            <option value="java">Java Full Stack</option>
+            <option value="python">Python Development</option>
+            <option value="ai">AI / ML Course</option>
+            <option value="web">Web Development</option>
+            <option value="cloud">Cloud Technology</option>
+        </select><br><br>
+
+        <label>Preferred Technologies:</label><br>
+        <input type="checkbox" name="tech_html" value="HTML" checked>
+        <label>HTML</label>
+        <input type="checkbox" name="tech_css" value="CSS">
+        <label>CSS</label>
+        <input type="checkbox" name="tech_js" value="JavaScript">
+        <label>JavaScript</label>
+        <input type="checkbox" name="tech_react" value="React">
+        <label>React</label><br><br>
+
+        <label>Age:</label>
+        <input type="number" name="age" min="18" max="60" step="1" required><br><br>
+
+        <label>Create Password:</label>
+        <input type="password" name="password" placeholder="Min 6 characters" minlength="6" maxlength="20" pattern="[A-Za-z0-9@#$%^&+=]{6,20}" required><br><br>
+
+        <label>Application ID :</label>
+        <input type="text" value="APP-2025-001" readonly><br><br>
+
+        <label>Referral Code :</label>
+        <input type="text" value="Not Applicable" disabled><br><br>
+
+        <button type="submit">Submit Application</button>
+    </fieldset>
+</form>
+
+
+
+        </section>
+    </main>
+    <div class="btn-box" style="text-align: center; margin-top: 40px;">
+                <a href="./enrollment_form.html" style="text-decoration: none; display: inline-block; margin: 20px 0 20px ; color: #fff; background-color: orange; padding: 15px 25px; border-radius: 40px; font-size: 20px;">Menu &rarr;</a>
+                <br>
+                <a href="./navigation.html" style="text-decoration: none; color: #fff; background-color: rgb(66, 71, 65); padding: 15px 25px; border-radius: 40px; font-size: 20px;">Final</a>
+            </div>
+</body>
+</html>
